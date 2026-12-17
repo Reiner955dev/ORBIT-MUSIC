@@ -122,8 +122,7 @@ fun OrbitMusicApp() {
                             ) {
                                 Text("ORBIT PICKS", color = Mint, fontWeight = FontWeight.Bold, letterSpacing = 2.sp)
                                 Column {
-                                    Text("Tu próxima
-banda sonora", fontSize = 25.sp, fontWeight = FontWeight.Bold)
+                                    Text("Tu próxima\nbanda sonora", fontSize = 25.sp, fontWeight = FontWeight.Bold)
                                     Text("Una experiencia hecha para escuchar.", color = Color(0xFFD4E5E8))
                                 }
                             }
